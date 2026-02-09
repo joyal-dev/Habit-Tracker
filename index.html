@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="controls">
+    <button id="resetStreak" title="Reset Streak">🔄</button>
+    <button id="darkToggle">🌙</button>
+  </div>
+
+  <div class="container">
+    <h1>Daily Habit Tracker</h1>
+
+    <div class="top-bar">
+      <div class="streak">🔥 Streak: <span id="streak">0</span> days</div>
+    </div>
+
+    <div class="form">
+      <input id="taskName" placeholder="Habit name" />
+      <input id="taskTime" type="number" placeholder="Time (minutes)" />
+
+      <select id="category">
+        <option value="Health">Health</option>
+        <option value="Study">Study</option>
+        <option value="Work">Work</option>
+      </select>
+
+      <button onclick="addTask()">Add Habit</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+
+  <!-- Custom Confirmation Modal -->
+  <div id="customModal" class="modal-overlay">
+    <div class="modal-content">
+      <p id="modalMessage">Are you sure?</p>
+      <div class="modal-actions">
+        <button id="modalConfirm" class="modal-btn confirm">Confirm</button>
+        <button id="modalCancel" class="modal-btn cancel">Cancel</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
